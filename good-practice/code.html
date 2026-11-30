@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Core principles – Research Engineering Handbook</title>
+<title>Code style – Research Engineering Handbook</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -29,24 +29,24 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
-<meta name="quarto:offset" content="./">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d16eeaba5df2da7b4a20180173f0d7c6.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script src="../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../">
+<script src="../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
+<script src="../site_libs/quarto-html/popper.min.js"></script>
+<script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-269274033a60822b82f6f4150f810f01.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -85,7 +85,7 @@ ul.task-list li input[type="checkbox"] {
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
-    <a class="navbar-brand" href="./index.html">
+    <a class="navbar-brand" href="../index.html">
     <span class="navbar-title">Research Engineering Handbook</span>
     </a>
   </div>
@@ -99,7 +99,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./core-principles.html">Core principles</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../good-practice/index.html">Good practice</a></li><li class="breadcrumb-item"><a href="../good-practice/code.html">Code style</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -113,19 +113,13 @@ ul.task-list li input[type="checkbox"] {
     <ul class="list-unstyled mt-1">
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./index.html" class="sidebar-item-text sidebar-link">
+  <a href="../index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Home</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./core-principles.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Core principles</span></a>
   </div>
 </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="./tools/index.html" class="sidebar-item-text sidebar-link">
+            <a href="../tools/index.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text" id="quarto-sidebar-section-1-label">Tools</span></a>
             <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true" aria-label="Toggle section: Tools">
               <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
@@ -134,55 +128,55 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./tools/computing-resources.html" class="sidebar-item-text sidebar-link">
+  <a href="../tools/computing-resources.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Computing resources</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./tools/programming-languages.html" class="sidebar-item-text sidebar-link">
+  <a href="../tools/programming-languages.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Programming languages</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./tools/scientific-libraries.html" class="sidebar-item-text sidebar-link">
+  <a href="../tools/scientific-libraries.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Scientific libraries and tools</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./tools/version-control.html" class="sidebar-item-text sidebar-link">
+  <a href="../tools/version-control.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Version control</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./tools/open-source.html" class="sidebar-item-text sidebar-link">
+  <a href="../tools/open-source.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Open source</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./tools/managing-environments.html" class="sidebar-item-text sidebar-link">
+  <a href="../tools/managing-environments.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Managing environments</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./tools/visualisation-and-communication.html" class="sidebar-item-text sidebar-link">
+  <a href="../tools/visualisation-and-communication.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Data visualisation and communication</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./tools/web-development.html" class="sidebar-item-text sidebar-link">
+  <a href="../tools/web-development.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Web development</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./tools/other.html" class="sidebar-item-text sidebar-link">
+  <a href="../tools/other.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Other tools</span></a>
   </div>
 </li>
@@ -190,61 +184,61 @@ ul.task-list li input[type="checkbox"] {
   </li>
         <li class="sidebar-item sidebar-item-section">
       <div class="sidebar-item-container"> 
-            <a href="./style/index.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text" id="quarto-sidebar-section-2-label">Style guides</span></a>
-            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Toggle section: Style guides">
+            <a href="../good-practice/index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Good practice</span></a>
+            <button type="button" class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true" aria-label="Toggle section: Good practice">
               <i class="bi bi-chevron-right ms-2" aria-hidden="true"></i>
             </button> 
       </div>
       <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./style/code.html" class="sidebar-item-text sidebar-link">
+  <a href="../good-practice/principles.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Principles</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../good-practice/code.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">Code style</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./style/documentation.html" class="sidebar-item-text sidebar-link">
+  <a href="../good-practice/documentation.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Documentation style</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./style/writing.html" class="sidebar-item-text sidebar-link">
+  <a href="../good-practice/writing.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Writing style</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="../good-practice/quality-assurance.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Quality assurance</span></a>
   </div>
 </li>
       </ul>
   </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./community.html" class="sidebar-item-text sidebar-link">
+  <a href="../community.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Community</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./where.html" class="sidebar-item-text sidebar-link">
+  <a href="../where.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Where to find/store things</span></a>
   </div>
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./qa.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Quality assurance</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./thanks.html" class="sidebar-item-text sidebar-link">
+  <a href="../thanks.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Acknowledgements</span></a>
-  </div>
-</li>
-        <li class="sidebar-item">
-  <div class="sidebar-item-container"> 
-  <a href="./TODO.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">TODO</span></a>
   </div>
 </li>
     </ul>
@@ -257,20 +251,16 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#break-things-down-into-manageable-chunks" id="toc-break-things-down-into-manageable-chunks" class="nav-link active" data-scroll-target="#break-things-down-into-manageable-chunks">Break things down into manageable chunks</a></li>
-  <li><a href="#keep-notes-and-documentation" id="toc-keep-notes-and-documentation" class="nav-link" data-scroll-target="#keep-notes-and-documentation">Keep notes and documentation</a></li>
-  <li><a href="#use-the-appropriate-tool-for-the-job" id="toc-use-the-appropriate-tool-for-the-job" class="nav-link" data-scroll-target="#use-the-appropriate-tool-for-the-job">Use the appropriate tool for the job</a></li>
-  <li><a href="#check-things-meet-the-required-standard" id="toc-check-things-meet-the-required-standard" class="nav-link" data-scroll-target="#check-things-meet-the-required-standard">Check things meet the required standard</a></li>
-  <li><a href="#get-others-to-cross-check" id="toc-get-others-to-cross-check" class="nav-link" data-scroll-target="#get-others-to-cross-check">Get others to cross-check</a></li>
+  <li><a href="#structuring-analysis-for-reproducibility" id="toc-structuring-analysis-for-reproducibility" class="nav-link active" data-scroll-target="#structuring-analysis-for-reproducibility">Structuring analysis for reproducibility</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/Bristol-REG/handbook/edit/main/core-principles.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Bristol-REG/handbook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/Bristol-REG/handbook/edit/main/good-practice/code.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Bristol-REG/handbook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../good-practice/index.html">Good practice</a></li><li class="breadcrumb-item"><a href="../good-practice/code.html">Code style</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">Core principles</h1>
+<h1 class="title">Code style</h1>
 </div>
 
 
@@ -287,63 +277,51 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="break-things-down-into-manageable-chunks" class="level2">
-<h2 class="anchored" data-anchor-id="break-things-down-into-manageable-chunks">Break things down into manageable chunks</h2>
-<p>Smaller units of work are easier to communicate and help prevent you getting side-tracked.</p>
-<p>For example:</p>
+<p>One available guide on code style is the Government Analysis Function guidance on “Quality assurance of code for analysis and research” produced by the ONS, also known as <a href="https://best-practice-and-impact.github.io/qa-of-code-guidance/" id="duck-book">the Duck Book</a>.</p>
+<p>Two pages which can be highlighted here are:</p>
 <ul>
-<li>when planning a project, this might be dividing things into work packages and tasks,</li>
-<li>when working on a task, you could use the pomodoro technique,</li>
-<li>when coding, this might mean making regular commits, where each commit tries to do one thing.</li>
+<li><a href="https://best-practice-and-impact.github.io/qa-of-code-guidance/modular_code.html">modular code</a>,</li>
+<li><a href="https://best-practice-and-impact.github.io/qa-of-code-guidance/readable_code.html">readable code</a>.</li>
 </ul>
-</section>
-<section id="keep-notes-and-documentation" class="level2">
-<h2 class="anchored" data-anchor-id="keep-notes-and-documentation">Keep notes and documentation</h2>
-<p>This is useful not only to yourself in the future, but also to other members of the team if they take over or come back to something after a long period of time.</p>
-<p>We recommend you keep both:</p>
+<p>This contains recommendations on (amongst other things) naming conventions, style and formatting.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Tips
+</div>
+</div>
+<div class="callout-body-container callout-body">
 <ul>
-<li><strong>personal notes</strong> to record your thinking and what you do each day (so you can go back to something, even if not making a decision at this point),</li>
-<li><strong>project documentation</strong> including relevant context, decisions made and the reasons for changes. These are part of our institutional, rather than individual, memory.</li>
+<li><a href="https://github.com/psf/black">Black</a> is a tool which can be used to apply <a href="https://peps.python.org/pep-0008/">PEP-8</a> formatting to Python code.</li>
+<li>RStudio can reformat your R code automatically (Ctrl-Shift-A by default).</li>
 </ul>
-<p>Project documentation includes:</p>
+</div>
+</div>
+<section id="structuring-analysis-for-reproducibility" class="level2">
+<h2 class="anchored" data-anchor-id="structuring-analysis-for-reproducibility">Structuring analysis for reproducibility</h2>
+<p>When structuring an analysis pipeline, one suggestion is to <a href="https://best-practice-and-impact.github.io/qa-of-code-guidance/project_structure.html">structure your project</a> so that:</p>
 <ul>
-<li><code>README</code> documents,</li>
-<li>checklists,</li>
-<li>changelogs,</li>
-<li>decision logs,</li>
-<li>event logs.</li>
+<li>raw data is read-only,</li>
+<li>all your outputs are disposable,</li>
+<li>(if possible) a small number of commands can re-run all your analysis and reproduce all the outputs from scratch.</li>
 </ul>
-<p>If you’ve completed a quality assurance-related activity, such as peer review, then also record that you’ve done it.</p>
-</section>
-<section id="use-the-appropriate-tool-for-the-job" class="level2">
-<h2 class="anchored" data-anchor-id="use-the-appropriate-tool-for-the-job">Use the appropriate tool for the job</h2>
-<p>We prefer tools that give immediate feedback.</p>
-<p>For example:</p>
-<ul>
-<li>when writing code, this might be an IDE that checks your code for errors and gives visual feedback,</li>
-<li>for documents, this might be an editor that allows real-time editing and has automatic spellchecking.</li>
-</ul>
-</section>
-<section id="check-things-meet-the-required-standard" class="level2">
-<h2 class="anchored" data-anchor-id="check-things-meet-the-required-standard">Check things meet the required standard</h2>
-<p>We design-in regular checks within our standard process.</p>
-<p>For example:</p>
-<ul>
-<li>with code, this might be using automated tests to check the functionality is as intended,</li>
-<li>for a data analysis pipeline, this could be checking some sample data produced a known output,</li>
-<li>for the writing of a bid document, this might be regularly reviewing it against the scoring criteria.</li>
-</ul>
-<p>Keep a record of these steps.</p>
-</section>
-<section id="get-others-to-cross-check" class="level2">
-<h2 class="anchored" data-anchor-id="get-others-to-cross-check">Get others to cross-check</h2>
-<p>Other people can provide a different perspective and can perform different types of check.</p>
-<p>For example:</p>
-<ul>
-<li>when coding, this might be undertaking code review or pair programming,</li>
-<li>at the start of a project, this could be a team meeting to discuss ethical or governance issues, or the overall approach you are taking.</li>
-</ul>
-<p>Don’t wait until the end of a project to do this! Again, keep a record of these steps.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>In some situations it can be difficult to produce an <em>easily</em> reproducible pipeline. For example when using HPC, code often needs to be run across different systems and different environments. This is fine – just ensure there is enough documentation so that it is <em>technically possible</em> for someone to reproduce your work.</p>
+</div>
+</div>
+<p>There are also many templates for data science projects in particular. One such template is the <a href="https://best-practice-and-impact.github.io/govcookiecutter/">govcookiecutter</a> and <a href="https://dataingovernment.blog.gov.uk/2021/07/20/govcookiecutter-a-template-for-data-science-projects/">its associated blog post</a>.</p>
 
 
 </section>
@@ -833,7 +811,7 @@ ul.task-list li input[type="checkbox"] {
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/Bristol-REG/handbook/edit/main/core-principles.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Bristol-REG/handbook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/Bristol-REG/handbook/edit/main/good-practice/code.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Bristol-REG/handbook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">

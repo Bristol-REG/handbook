@@ -1,13 +1,5 @@
 [
   {
-    "listing": "/style/index.html",
-    "items": [
-      "/style/code.html",
-      "/style/documentation.html",
-      "/style/writing.html"
-    ]
-  },
-  {
     "listing": "/tools/index.html",
     "items": [
       "/tools/computing-resources.html",
@@ -19,6 +11,16 @@
       "/tools/visualisation-and-communication.html",
       "/tools/web-development.html",
       "/tools/other.html"
+    ]
+  },
+  {
+    "listing": "/good-practice/index.html",
+    "items": [
+      "/good-practice/principles.html",
+      "/good-practice/code.html",
+      "/good-practice/documentation.html",
+      "/good-practice/writing.html",
+      "/good-practice/quality-assurance.html"
     ]
   }
 ]
