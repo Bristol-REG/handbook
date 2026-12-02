@@ -5,28 +5,28 @@ order: 30
 
 ## Pathway outline
 
-The essential pathway is recommended for everyone working on research technical professional (RTP) projects but can be particularly useful for new starters.
+The essential pathway aims to collect together a set of skills which are relevant to any research technical professional (RTP) project (e.g. Research Software Engineers, Data Scientists). Rather than focusing entirely on the technical skills, this highlights a key set of transferable skills useful for many different types of project. Even for new starters, this will likely contain skills you already have experience of but this pathway is designed to encourage you to consolidate and reflect on how to best put these into practice.
 
-From the [skills framework](skills-framework.qmd) used for this pathway, we have considered what skills could be minimal set of skills to develop and hone as a part of any Research Software Engineer (RSE) / Data Scientist / RTP project.
-
-These are focussed on the following areas:
+For this, we have made use of a [skills framework](skills-framework.qmd) and some linked resources, considering a minimal set of skills needed for someone working on an RTP project. We have highlighted the following areas:
 
  - Communication
  - Time management
- - Software Engineering
- - Domain specific knowledge
+ - Solution design
+ - Gaining domain specific knowledge
+
+## Skills
 
 From the skills framework the selected [skills and competencies](https://directframework.com/framework/skills_and_competencies/) are:
 
- - [Software requirements](https://directframework.com/framework/skills/software-requirements/)
- - [Task management](https://directframework.com/framework/skills/task-management/)
- - [Code review](https://directframework.com/framework/skills/code-review/)
+ - [Software requirements](https://directframework.com/framework/skills/software-requirements/) - Ability to effectively elicit, analyse and document the needs and requirements of stakeholders, translating them into a clear and actionable set of software specifications.
+ - [Task management](https://directframework.com/framework/skills/task-management/) - Ability to effectively identify, break down, organise, assign, prioritise and track tasks and the use of resources (time, money and human resources) to ensure goals are achieved efficiently, within scope, and on schedule.
+ - [Code review](https://directframework.com/framework/skills/code-review/) - Ability to effectively evaluate and improve the quality of code by understanding the code structure, logic as well as soft skills like clear communication and constructive feedback
  - Something specific to the technology stack on your project. See the [skills framework competencies](https://directframework.com/framework/skills_and_competencies/) for more details of potential options and resources.
 
 
 ## Completing the pathway
 
-This pathway outlines the skills you're aiming to build and some initial resources to engage with to achieve this. For the first three skills, to complete the pathway you should review the resource(s) provided and consider how this can relate to the project you are working on / planning to work on. For all skills, it is recommended to note down your thoughts on these questions as well as a short outline on next steps.
+This pathway outlines the skills you're aiming to consolidate and some initial resources to engage with to achieve this. For the first three skills, to complete the pathway you should review the resource(s) provided and consider how this can relate to the project you are working on / planning to work on. For all skills, it is recommended to keep a workbook, noting down your thoughts on these questions as well as a short outline on next steps.
 
 Reflect on the following:
 
