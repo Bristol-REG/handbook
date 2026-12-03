@@ -21,7 +21,7 @@ Based on these broad areas, we have selected the following [skills and competenc
 | Skill | Description | Resources |
 |-------|-------------|-----------|
 | [Software requirements](https://directframework.com/framework/skills/software-requirements/) | Ability to effectively elicit, analyse and document the needs and requirements of stakeholders, translating them into a clear and actionable set of software specifications. |  |
-| [Task management](https://directframework.com/framework/skills/task-management/) | Ability to effectively identify, break down, organise, assign, prioritise and track tasks and the use of resources (time, money and human resources) to ensure goals are achieved efficiently, within scope, and on schedule. |  |
+| [Task management](https://directframework.com/framework/skills/task-management/) | Ability to effectively identify, break down, organise, assign, prioritise and track tasks and the use of resources (time, money and human resources) to ensure goals are achieved efficiently, within scope, and on schedule. | [Good practices: Task management](../good-practice/task-management.qmd) |
 | [Code review](https://directframework.com/framework/skills/code-review/) | Ability to effectively evaluate and improve the quality of code by understanding the code structure, logic as well as soft skills like clear communication and constructive feedback. |  |
 | *Technology-specific skill* | Something specific to the technology stack on your project. | [Skills and competencies](https://directframework.com/framework/skills_and_competencies/) |
 
@@ -30,7 +30,7 @@ Based on these broad areas, we have selected the following [skills and competenc
 
 ## Completing the pathway
 
-This pathway outlines the skills you're aiming to consolidate and some initial resources to engage with to achieve this. For the first three skills, to complete the pathway you should review the resource(s) provided and consider how this can relate to the project you are working on / planning to work on. For all skills, it is recommended to keep a workbook, noting down your thoughts on these questions as well as a short outline on next steps.
+This pathway outlines the skills you're aiming to consolidate and some initial resources to engage with to achieve this. For the first three skills, to complete the pathway you should review at least the Key Resource provided and consider how this can relate to the project you are working on / planning to work on. For all skills, it is recommended to keep a workbook, noting down your thoughts on these questions as well as a short outline on next steps.
 
 Reflect on the following:
 
