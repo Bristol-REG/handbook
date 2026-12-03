@@ -96,7 +96,7 @@
     "href": "tools/computing-resources.html#laptop",
     "title": "Computing resources",
     "section": "Laptop",
-    "text": "Laptop\nYour laptop will be supplied by the University. If you request a Windows or Mac device, this allows you to use desktop versions of the Office 365 apps.\nUsing your local machine for small projects (or those where you’d like to use other software locally) can allow easier working without context switching. For development using a Unix-like environment can often make working on code easier. On Windows, you can use Windows Subsystem for Linux (WSL) for this.\n\n\n\n\n\n\nImportant\n\n\n\nAlways make sure your data is backed up. OneDrive syncing should be set up automatically on your device, although for users of WSL this requires additional set-up. 1\nFor most documents, the appropriate location on SharePoint is the best place to store things. You can add SharePoint shortcuts to your OneDrive, meaning those folders get synced too. Or you can sync entire SharePoint libraries, but this is often too much for the OneDrive sync client to handle!",
+    "text": "Laptop\nYour laptop will be supplied by the University. If you request a Windows or Mac device, this allows you to use desktop versions of the Office 365 apps.\nUsing your local machine for small projects (or those where you’d like to use other software locally) can allow easier working without context switching. For development, using a Unix-like environment can often make working on code easier. On Windows, you can use Windows Subsystem for Linux (WSL) for this.\n\n\n\n\n\n\nImportant\n\n\n\nAlways make sure your data is backed up. OneDrive syncing should be set up automatically on your device, although for users of WSL this requires additional set-up. 1\nFor most documents, the appropriate location on SharePoint is the best place to store things. You can add SharePoint shortcuts to your OneDrive, meaning those folders get synced too. Or you can sync entire SharePoint libraries, but this is often too much for the OneDrive sync client to handle!",
     "crumbs": [
       "Tools",
       "Computing resources"
@@ -107,7 +107,7 @@
     "href": "tools/computing-resources.html#high-performance-computing-hpc-clusters",
     "title": "Computing resources",
     "section": "High Performance Computing (HPC) clusters",
-    "text": "High Performance Computing (HPC) clusters\nThe University runs the BluePebble HPC cluster.\nYou can apply for access to the University HPC.\nOnce granted access, you will need to be within campus or use the University VPN to connect to the HPC login servers before you can submit jobs.\nThere are also national HPC facilities for specific uses, for example JASMIN for environmental science.\n\n\n\n\n\n\nImportant\n\n\n\nThe HPC systems are not backed up and you need to transfer important files to GitHub or the RDSF.",
+    "text": "High Performance Computing (HPC) clusters\nThe University runs the BluePebble HPC cluster.\nYou can apply for access to the University HPC.\nOnce granted access, you will need to be on campus or use the University VPN to connect to the HPC login servers before you can submit jobs.\nThere are also national HPC facilities for specific uses, for example JASMIN for environmental science.\n\n\n\n\n\n\nImportant\n\n\n\nThe HPC systems are not backed up and you need to transfer important files to GitHub or the RDSF.",
     "crumbs": [
       "Tools",
       "Computing resources"
@@ -118,7 +118,7 @@
     "href": "tools/computing-resources.html#research-data-storage-facility-rdsf",
     "title": "Computing resources",
     "section": "Research Data Storage Facility (RDSF)",
-    "text": "Research Data Storage Facility (RDSF)\nThe RDSF provides long-term data storage for research projects. Each user gets 5 TB of storage for free.\nIf you are a project’s principal investigator, you can apply for RDSF storage by becoming a data steward for your project.\nYou will need to be within campus or use the University VPN to connect to the RDSF. Depending on your project’s settings, this storage may also be accessible from HPC and/or other servers.",
+    "text": "Research Data Storage Facility (RDSF)\nThe RDSF provides long-term data storage for research projects. Each user gets 5 TB of storage for free.\nIf you are a project’s principal investigator, you can apply for RDSF storage by becoming a data steward for your project.\nYou will need to be on campus or use the University VPN to connect to the RDSF. Depending on your project’s settings, this storage may also be accessible from HPC and/or other servers.",
     "crumbs": [
       "Tools",
       "Computing resources"
@@ -195,7 +195,7 @@
     "href": "tools/visualisation-and-communication.html#communication",
     "title": "Data visualisation and communication",
     "section": "Communication",
-    "text": "Communication\nFor creating reproducible code-driven documents, some suggestions are:\n\nQuarto (formerly RMarkdown) for Python, R or even without code (for example, this website!)\nJupyterLab and Jupyter Notebooks for Python.",
+    "text": "Communication\nFor creating reproducible code-driven documents, some suggestions are:\n\nQuarto (formerly R Markdown) for Python, R or even without code (for example, this website!)\nJupyterLab and Jupyter Notebooks for Python.",
     "crumbs": [
       "Tools",
       "Data visualisation and communication"
@@ -228,7 +228,7 @@
     "href": "tools/visualisation-and-communication.html#no-code-tools",
     "title": "Data visualisation and communication",
     "section": "No-code tools",
-    "text": "No-code tools\nThere are many tools that can be used for visualisation (and analysis) of data that do not require code. Although these can be difficult to version control and may require additional software licences, they can be much more accessible for collaborators. These might be a good fit for some projects.\n\nExcel: useful for quickly exploring data. Very flexible and generally accessible to all. But can introduce problems with some data types and easy to follow bad practices.\nPower BI: primarily used for business analysis. Can connect to a variety of data sources inside the Microsoft 365 ecosystem. Can produce dashboards that can be shared securely within the University.\nTableau: similar to Power BI. Popular in industry. The JGI often has a training session on Tableau during Data Week.",
+    "text": "No-code tools\nThere are many tools that can be used for visualisation (and analysis) of data that do not require code. Although these can be difficult to version control and may require additional software licences, they can be much more accessible for collaborators. These might be a good fit for some projects.\n\nExcel: useful for quickly exploring data. Very flexible and generally accessible to all. But can introduce problems with some data types and makes it easy to follow bad practices.\nPower BI: primarily used for business analysis. Can connect to a variety of data sources inside the Microsoft 365 ecosystem. Can produce dashboards that can be shared securely within the University.\nTableau: similar to Power BI. Popular in industry. The JGI often has a training session on Tableau during Data Week.",
     "crumbs": [
       "Tools",
       "Data visualisation and communication"
@@ -402,7 +402,7 @@
     "href": "tools/version-control.html#git",
     "title": "Version control",
     "section": "Git",
-    "text": "Git\nGit can be used for version control to track and manage changes to code.\n\n\n\n\n\n\nTip\n\n\n\nFor collaborative work, committing frequently and following the principles of trunk-based development can help ensure this minimises code divergance.",
+    "text": "Git\nGit can be used for version control to track and manage changes to code.\n\n\n\n\n\n\nTip\n\n\n\nFor collaborative work, committing frequently and following the principles of trunk-based development can help ensure this minimises code divergence.",
     "crumbs": [
       "Tools",
       "Version control"
@@ -512,7 +512,7 @@
     "href": "tools/managing-environments.html",
     "title": "Managing environments",
     "section": "",
-    "text": "It is often important for reproduciblity to keep track of the exact versions of the software libraries you are using.\nGenerally this is done by creating a reproducible environment (also called a virtual environment).\nSome tools also allow you to use different versions of Python or R for different environments.",
+    "text": "It is often important for reproducibility to keep track of the exact versions of the software libraries you are using.\nGenerally this is done by creating a reproducible environment (also called a virtual environment).\nSome tools also allow you to use different versions of Python or R for different environments.",
     "crumbs": [
       "Tools",
       "Managing environments"
@@ -567,7 +567,7 @@
     "href": "tools/web-development.html#interactive-websites",
     "title": "Web development",
     "section": "Interactive websites",
-    "text": "Interactive websites\n\nFlask: a Python library for rapidly creating websites. Useful for data ingress/egress pages, for example when working with Internet of Things (IoT) devices.\nDjango: a more substantial batteries-included Python framework for developing entire websites.\n\n\n\n\n\n\n\nTipTips\n\n\n\n\nIf you’re creating an interactive website then it is recommended you think early on about how and where your website will be hosted, and who needs to have access to it. It is possible to host public-facing websites by requesting a virtual machine (VM) from IT Services, however you will need to go through a data protection impact assessment (DPIA) and penetration testing steps before your site can be used outside the University.\nFor more substantial websites, it is worth approaching Research IT at the project costing stage. They develop websites and apps professionally and use similar tools.",
+    "text": "Interactive websites\n\nFlask: a Python library for rapidly creating websites. Useful for data ingress/egress pages, for example when working with Internet of Things (IoT) devices.\nDjango: a more substantial batteries-included Python framework for developing entire websites.\n\n\n\n\n\n\n\nTipTips\n\n\n\n\nIf you’re creating an interactive website then it is recommended you think early on about how and where your website will be hosted, and who needs to have access to it. It is possible to host public-facing websites by requesting a virtual machine (VM) from IT Services; however, you will need to go through a data protection impact assessment (DPIA) and penetration testing steps before your site can be used outside the University.\nFor more substantial websites, it is worth approaching Research IT at the project costing stage. They develop websites and apps professionally and use similar tools.",
     "crumbs": [
       "Tools",
       "Web development"
