@@ -12,7 +12,39 @@ This can be done by:
 - when possible, discussing within a team and providing enough feedback so that you don't go down dead ends too often,
 - discussing ethics and data hazards.
 
-## QA activities
+## Use the appropriate tool for the job
+
+Tools which provide immediate feedback can be useful for development and for spotting errors.
+
+For example:
+
+- when writing code, this might be an IDE that checks your code for errors and gives visual feedback,
+- for documents, this might be an editor that allows real-time editing and has automatic spellchecking.
+
+## Check things meet the required standard
+
+Designing-in regular checks within the standard process means this can be validated regularly.
+
+For example:
+
+- with code, this might be using automated tests to check the functionality is as intended,
+- for a data analysis pipeline, this could be checking some sample data produced a known output,
+- for the writing of a bid document, this might be regularly reviewing it against the scoring criteria.
+
+Keep a record of these steps.
+
+## Get others to cross-check
+
+Other people can provide a different perspective and can perform different types of check.
+
+For example:
+
+- when coding, this might be undertaking code review or pair programming,
+- at the start of a project, this could be a team meeting to discuss ethical or governance issues, or the overall approach you are taking.
+
+You shouldn't wait until the end of a project to do this! Again, keep a record of these steps.
+
+## Overall QA activities
 
 - Peer review,
 - Code review,

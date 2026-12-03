@@ -1,0 +1,72 @@
+---
+title: Task management
+order: 10
+---
+
+[Task management](https://en.wikipedia.org/wiki/Task_management) is the process of identifying, organising, prioritising and tracking the work needed to reach a goal.
+On a research technical project, this means breaking the work down into clear, manageable pieces, keeping track of what's in progress and what's left to do, and adapting as priorities change.
+
+Good task management makes it easier to estimate how long things will take, communicate progress to collaborators, and hand work over to others when needed.
+
+[]{#task-management-key-resource}
+
+::: {.callout-tip}
+## Key resource
+The key resource for this skill is
+[Software Carpentries: Task Management for Humans](https://carpentries-incubator.github.io/task-management/introduction.html). If you're following a training pathway this is the main resource to focus on.
+:::
+
+## Principles
+
+### Break things down into manageable chunks
+
+Smaller units of work are easier to communicate and help prevent you getting side-tracked.
+
+For example:
+
+- when planning a project, this might be dividing things into work packages and tasks,
+- when working on a task, you could use the [pomodoro technique](https://www.pomodorotechnique.com/),
+- when coding, this might mean making regular commits, where each commit tries to do one thing.
+
+### Keep notes and documentation
+
+This is useful not only to yourself in the future, but also to other members of any team you're working within if they take over or come back to something after a long period of time.
+
+One recommendation is that you keep both:
+
+- **personal notes** to record your thinking and what you do each day (so you can go back to something, even if not making a decision at this point),
+- **project documentation** including relevant context, decisions made and the reasons for changes. These are part of your institutional, rather than individual, memory.
+
+Project documentation includes:
+
+- `README` documents,
+- checklists,
+- changelogs,
+- decision logs,
+- event logs.
+
+If you've completed a quality assurance-related activity, such as peer review, then also record that you've done it.
+
+### Use the appropriate tool for the job
+
+There are many ways to manage tasks and the way you choose to approach this may be dependent on a variety of factors.
+The scale and type of the project, the size of the team, who else you're working with and what tools are already in use can all influence which approach works best.
+Even on a small project, keeping your task list somewhere visible, such as alongside the code, makes it easier for others to see progress and pick up the work if needed. Larger or collaborative projects often benefit further from a shared tool that everyone can see and update.
+
+A few common methods can help structure your tasks:
+
+- [Kanban boards](https://en.wikipedia.org/wiki/Kanban_board): tasks move through columns (e.g. *To do*, *In progress*, *Done*), making it easy to see progress and spot bottlenecks
+- [Gantt charts](https://en.wikipedia.org/wiki/Gantt_chart): tasks are shown against a timeline, which is useful for planning dependencies and deadlines on longer projects.
+
+Some commonly used tools include:
+
+- [GitHub Issues](https://docs.github.com/en/issues): a lightweight way to track tasks, bugs and discussions directly alongside the code in a repository,
+- [GitHub Projects](https://docs.github.com/en/issues/planning-and-tracking-with-projects): boards, tables and roadmaps built on top of GitHub Issues for tracking work across one or more repositories,
+   - Includes options for Kanban board and loose Gaant chart views
+- [Trello](https://trello.com/): a simple, card-based board for organising tasks,
+   - Primarily a Kanban board with plugin options around Gaant charts (may cost money)
+- [Asana](https://asana.com/): a web and mobile application for teams to organise, track and manage their work.
+
+See: [DIRECT Framework](https://directframework.com/framework/skills/task-management/) for more details on this.
+
+If you're joining an existing project, it's usually best to start with whatever the team already uses.
