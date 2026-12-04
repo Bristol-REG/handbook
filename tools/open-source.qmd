@@ -3,13 +3,6 @@ title: Open source
 order: 45
 ---
 
-::: {.callout-note}
-## Can you release your code as open source?
-
-The University is in the process of producing an _Open Source Code_ policy.
-Once it is published, this page will be updated.
-:::
-
 Consider making all new source code open and reusable, and publishing it under appropriate licences.
 Or if this is not possible, provide a convincing explanation of why this cannot be done for specific subsets of the source code.
 
@@ -35,7 +28,7 @@ You **should not** release code that:
 
 ### References
 
-- (In preparation) Open Source Code policy, University of Bristol
+- [Open Code Sub-Policy](https://www.bristol.ac.uk/staff/researchers/open-research/open-research-policy/open-code-sub-policy/), University of Bristol
 - [When code should be open or closed](https://www.gov.uk/government/publications/open-source-guidance/when-code-should-be-open-or-closed), GOV.UK
 - [Be open and use open source](https://www.gov.uk/guidance/be-open-and-use-open-source), GOV.UK
 - [Choosing an open-source licence](https://software.ac.uk/resources/guides/choosing-open-source-licence), Software Sustainability Institute
