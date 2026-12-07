@@ -10,7 +10,7 @@ The essential pathway aims to collect together a set of skills which are relevan
 For this, we have made use of a [skills framework](skills-framework.qmd) and some linked resources, considering a minimal set of skills needed for someone working on an RTP project. We have highlighted the following areas:
 
  - Communication
- - Time management
+ - Task and time management
  - Solution design
  - Gaining domain specific knowledge
 
