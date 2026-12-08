@@ -1,0 +1,87 @@
+---
+title: Solution design
+order: 20
+---
+
+Solution design covers how you plan and structure your approach to a problem, from understanding what is needed through to choosing tools and organising the code, data and analysis.
+
+An important aspect of this is adhering to code quality best practices and considering how to fold these into your solution.
+
+[]{#solution-design-key-resource}
+
+::: {.callout-tip}
+## Key resource
+The key resource for this skill is
+[Research Software Quality Toolkit (RSQKit)](https://everse.software/RSQKit/). If you're following a training pathway it is recommeded to focus on the ["Quality of Research Software"](https://everse.software/RSQKit/quality) and to choose one of the [Research Software Stories](https://everse.software/RSQKit/research_software_stories) to consider.
+:::
+
+## A realistic starting point
+
+Not all code needs to meet the same standard from the outset.
+Exploratory work, such as prototyping analysis in a Jupyter notebook or creating a quick script, is often about getting something working quickly, which is often a reasonable trade-off to make.
+
+One way to consider this is as [technical debt](https://martinfowler.com/bliki/TechnicalDebt.html): taking shortcuts now to make faster progress, knowing there will likely need to be some tidy up later.
+A small amount of debt is fine, but this can build up "interest" over time: code becomes harder to understand, change or reuse, and bugs become easier to introduce and harder to spot.
+
+Some signs it may be time to review the code and consider how to "pay back" some of the debt:
+
+- you're copying and pasting the same code in several places,
+- you find it hard to remember how or why something works.
+- the code is being reused, shared or handed over to someone else,
+- the results are going to be published or relied on for decisions,
+
+At that point, the practices below can help make the code easier to maintain.
+
+## Structuring analysis for reproducibility
+
+When structuring an analysis pipeline, one suggestion is to [structure your project](https://best-practice-and-impact.github.io/qa-of-code-guidance/project_structure.html) so that:
+
+- raw data is read-only,
+- all your outputs are disposable,
+- (if possible) a small number of commands can re-run all your analysis and reproduce all the outputs from scratch.
+
+::: {.callout-tip}
+In some situations it can be difficult to produce an _easily_ reproducible pipeline.
+For example when using HPC, code often needs to be run across different systems and different environments.
+This is fine -- just ensure there is enough documentation so that it is _technically possible_ for someone to reproduce your work.
+:::
+
+There are also many templates for data science projects in particular. One such template is the [govcookiecutter](https://best-practice-and-impact.github.io/govcookiecutter/) and [its associated blog post](https://dataingovernment.blog.gov.uk/2021/07/20/govcookiecutter-a-template-for-data-science-projects/).
+
+## Code style
+
+One available guide on code style is the Government Analysis Function guidance on "Quality assurance of code for analysis and research" produced by the ONS, also known as [the Duck Book](https://best-practice-and-impact.github.io/qa-of-code-guidance/){#duck-book}.
+
+Two pages which can be highlighted here are:
+
+- [modular code](https://best-practice-and-impact.github.io/qa-of-code-guidance/modular_code.html),
+- [readable code](https://best-practice-and-impact.github.io/qa-of-code-guidance/readable_code.html).
+
+This contains recommendations on (amongst other things) naming conventions, style and formatting.
+
+::: {.callout-tip}
+## Tips
+
+- [Black](https://github.com/psf/black) is a tool which can be used to apply [PEP-8](https://peps.python.org/pep-0008/) formatting to Python code.
+- RStudio can reformat your R code automatically (Ctrl-Shift-A by default).
+:::
+
+## Checking your code works
+
+Code validation is an important part of ensuring your solution works as intended. 
+
+## Checking your code works
+
+Code validation is an important part of ensuring your solution works as intended.
+This doesn't have to start with a full test suite: even simple checks can catch problems early, and these can be built on as the code matures.
+
+Some ways to check your code include:
+
+- running it on a small sample of data where you already know what the output should be,
+- checking intermediate results look sensible (e.g. the number of rows, ranges of values or missing data),
+- writing automated tests which check that individual functions behave as expected, for example using [`pytest`](https://docs.pytest.org/) for Python or [`testthat`](https://testthat.r-lib.org/) for R.
+
+Automated tests become more valuable as code is reused, shared or changed, as they make it easier to spot when something has broken.
+They can also be run automatically whenever changes are made, for example using [GitHub Actions](https://github.com/features/actions).
+
+See the Turing Way's guide to [code testing](https://book.the-turing-way.org/reproducible-research/testing) for an introduction to the different types of testing and how to get started.
