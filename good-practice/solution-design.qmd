@@ -68,10 +68,6 @@ This contains recommendations on (amongst other things) naming conventions, styl
 
 ## Checking your code works
 
-Code validation is an important part of ensuring your solution works as intended. 
-
-## Checking your code works
-
 Code validation is an important part of ensuring your solution works as intended.
 This doesn't have to start with a full test suite: even simple checks can catch problems early, and these can be built on as the code matures.
 
