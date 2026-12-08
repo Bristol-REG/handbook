@@ -1,6 +1,6 @@
 ---
 title: Essential pathway
-order: 30
+order: 20
 ---
 
 ## Pathway outline
