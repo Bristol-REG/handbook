@@ -22,7 +22,7 @@ Based on these broad areas, we have selected the following [skills and competenc
 |-------|-------------|-----------|
 | [Software requirements](https://directframework.com/framework/skills/software-requirements/) | Ability to effectively elicit, analyse and document the needs and requirements of stakeholders, translating them into a clear and actionable set of software specifications. | [User Interviews 101](https://www.nngroup.com/articles/user-interviews/) |
 | [Task management](https://directframework.com/framework/skills/task-management/) | Ability to effectively identify, break down, organise, assign, prioritise and track tasks and the use of resources (time, money and human resources) to ensure goals are achieved efficiently, within scope, and on schedule. | [Good practices: Task management](../good-practice/task-management.qmd) |
-| [Code review](https://directframework.com/framework/skills/code-review/) | Ability to effectively evaluate and improve the quality of code by understanding the code structure, logic as well as soft skills like clear communication and constructive feedback. |  |
+| [Good software practices](https://directframework.com/framework/skills/good-software-practices/) | Understanding of and expertise in developing and maintaining software that adheres to the "good" software practices and knowledge of tools that test for them. | [Good practices: Solution Design](../good-practice/solution-design.qmd) |
 | *Technology-specific skill* | Something specific to the technology stack on your project. | [Skills and competencies](https://directframework.com/framework/skills_and_competencies/) |
 
 : {tbl-colwidths="[20,60,20]"}
