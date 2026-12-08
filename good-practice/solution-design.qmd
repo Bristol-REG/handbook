@@ -12,7 +12,7 @@ An important aspect of this is adhering to code quality best practices and consi
 ::: {.callout-tip}
 ## Key resource
 The key resource for this skill is
-[Research Software Quality Toolkit (RSQKit)](https://everse.software/RSQKit/). If you're following a training pathway it is recommeded to focus on the ["Quality of Research Software"](https://everse.software/RSQKit/quality) and to choose one of the [Research Software Stories](https://everse.software/RSQKit/research_software_stories) to consider.
+[Research Software Quality Toolkit (RSQKit)](https://everse.software/RSQKit/). If you're following a training pathway it is recommended to focus on the ["Quality of Research Software"](https://everse.software/RSQKit/quality) section and to choose one of the [Research Software Stories](https://everse.software/RSQKit/research_software_stories) to consider.
 :::
 
 ## A realistic starting point
