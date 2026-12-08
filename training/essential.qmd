@@ -5,37 +5,41 @@ order: 30
 
 ## Pathway outline
 
-The essential pathway aims to collect together a set of skills which are relevant to any research technical professional (RTP) project (e.g. Research Software Engineers, Data Scientists). Rather than focusing entirely on the technical skills, this highlights a key set of transferable skills useful for many different types of project. Even for new starters, this will likely contain skills you already have experience of but this pathway is designed to encourage you to consolidate and reflect on how to best put these into practice.
+The essential pathway aims to collect together a set of skills which are relevant to any research technical professional (RTP) project (e.g. Research Software Engineers, Data Scientists). Rather than focusing entirely on the technical skills, this highlights a key set of transferable skills useful for many different types of project and encourages one self-selected skill relevant to the technical domain you will be engaging with. Even for new starters, this will likely contain skills you already have experience of but this pathway is designed to encourage you to consolidate and reflect on how to best put these into practice.
 
 For this, we have made use of a [skills framework](skills-framework.qmd) and some linked resources, considering a minimal set of skills needed for someone working on an RTP project. We have highlighted the following areas:
 
  - Communication
  - Task and time management
  - Solution design
- - Gaining domain specific knowledge
+ - Role-specific technical skill
 
 ## Skills
 
 Based on these broad areas, we have selected the following [skills and competencies](https://directframework.com/framework/skills_and_competencies/) from the skills framework:
 
-| Skill | Description | Resources |
-|-------|-------------|-----------|
-| [Software requirements](https://directframework.com/framework/skills/software-requirements/) | Ability to effectively elicit, analyse and document the needs and requirements of stakeholders, translating them into a clear and actionable set of software specifications. | [User Interviews 101](https://www.nngroup.com/articles/user-interviews/) |
-| [Task management](https://directframework.com/framework/skills/task-management/) | Ability to effectively identify, break down, organise, assign, prioritise and track tasks and the use of resources (time, money and human resources) to ensure goals are achieved efficiently, within scope, and on schedule. | [Good practices: Task management](../good-practice/task-management.qmd) |
-| [Good software practices](https://directframework.com/framework/skills/good-software-practices/) | Understanding of and expertise in developing and maintaining software that adheres to the "good" software practices and knowledge of tools that test for them. | [Good practices: Solution Design](../good-practice/solution-design.qmd) |
-| *Technology-specific skill* | Something specific to the technology stack on your project. | [Skills and competencies](https://directframework.com/framework/skills_and_competencies/) |
+|     | Skill | Description | Resources |
+|-----|-------|-------------|-----------|
+| 1 | [Software requirements](https://directframework.com/framework/skills/software-requirements/) | Ability to effectively elicit, analyse and document the needs and requirements of stakeholders, translating them into a clear and actionable set of software specifications. | [User Interviews 101](https://www.nngroup.com/articles/user-interviews/) |
+| 2 | [Task management](https://directframework.com/framework/skills/task-management/) | Ability to effectively identify, break down, organise, assign, prioritise and track tasks and the use of resources (time, money and human resources) to ensure goals are achieved efficiently, within scope, and on schedule. | [Good practices: Task management](../good-practice/task-management.qmd) |
+| 3 | [Good software practices](https://directframework.com/framework/skills/good-software-practices/) | Understanding of and expertise in developing and maintaining software that adheres to the "good" software practices and knowledge of tools that test for them. | [Good practices: Solution Design](../good-practice/solution-design.qmd) |
+| 4 | Your choice of technical skill | Choose one skill relevant to your role you'd like to learn more about from [Information and data technologies](https://directframework.com/framework/skills_and_competencies/#information-and-data-technologies), [Software design and development](https://directframework.com/framework/skills_and_competencies/#software-design-and-development) or [Digital research infrastructures](https://directframework.com/framework/skills_and_competencies/#digital-research-infrastructures). | *Check the DIRECT learning resources page for the chosen skill* |
+|  |                                 | e.g. For Data science and analytics: [Data and statistical analysis](https://directframework.com/framework/skills/data-and-statistical-analysis/) |  |
+|  |                                 | e.g. For Cloud infrastructure: [Virtualisation and container infrastructure](https://directframework.com/framework/skills/virtualisation-and-container-infrastructure/) |  |
+|  |                                 | e.g. For HPC infrastructure: [Job scheduling and resource management](https://directframework.com/framework/skills/job-scheduling-and-resource-management/) |  |
 
-: {tbl-colwidths="[20,60,20]"}
+: {tbl-colwidths="[5,20,55,20]"}
 
 
 ## Completing the pathway
 
-This pathway outlines the skills you're aiming to consolidate and some initial resources to engage with to achieve this. For the first three skills, to complete the pathway you should review at least the Key Resource provided and consider how this can relate to the project you are working on / planning to work on. For all skills, it is recommended to keep a workbook, noting down your thoughts on these questions as well as a short outline on next steps.
+This pathway outlines the skills you're aiming to consolidate and an initial resource to engage with to achieve this. The initial resource may either link to some brief, internal advice which contain a "Key resource" (external) to engage with or directly to an external resource.
 
-Reflect on the following:
+For the first three skills, to complete the pathway you should review initial resource provided and consider how this can relate to the project or role you are working within / planning to work in. After reviewing the resource, reflect on the following:
 
  - How is this relevant to my current / new project?
  - Is this a new approach or is there any practice in this area I'm already undertaking / have undertaken previously which could map well here?
 
-For the final skill, you should review the options and choose something you would like to learn more about. As well as reviewing any current available resources, you should also spend a little time finding at least one new resource for yourself.
+For the final skill, you should review the options and choose something you would like to learn more about. As well as reviewing a relevant learning resource from the skills framework, you should also spend a little time finding at least one new resource for yourself.
 
+For all skills, it is recommended to keep a workbook, noting down your thoughts on the questions as well as a short outline on next steps.
