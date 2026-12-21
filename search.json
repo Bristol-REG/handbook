@@ -1,32 +1,22 @@
 [
   {
-    "objectID": "where.html",
-    "href": "where.html",
-    "title": "Where to find/store things",
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Welcome to the Research Engineering Handbook",
     "section": "",
-    "text": "The Research Engineering Group (REG) SharePoint contains key documents and resources related to REG, including details of meetings, presentations and reading group material. Access to the REG SharePoint can be granted if you have an opportunity to contribute to this shared resource.",
+    "text": "This handbook aims to:\n\nbe a place to find and share useful resources, advice, good practice and tools for research technical work,\nsupport the development of key skills through training pathways that link to these resources,\nand help produce quality outputs by making good practice easy to find and follow.\n\nThere are already many excellent resources both within the University and on the web, so this handbook gives a minimal overview of each area and signposts where to find out more. Specific examples are often given where they’re adding something which isn’t said elsewhere or to provide something concrete to review. Almost all examples are recommendations or suggestions rather than known requirements for particular tools or good practice.",
     "crumbs": [
-      "Where to find/store things"
+      "Home"
     ]
   },
   {
-    "objectID": "where.html#sharepoint",
-    "href": "where.html#sharepoint",
-    "title": "Where to find/store things",
+    "objectID": "index.html#purpose-of-the-handbook",
+    "href": "index.html#purpose-of-the-handbook",
+    "title": "Welcome to the Research Engineering Handbook",
     "section": "",
-    "text": "The Research Engineering Group (REG) SharePoint contains key documents and resources related to REG, including details of meetings, presentations and reading group material. Access to the REG SharePoint can be granted if you have an opportunity to contribute to this shared resource.",
+    "text": "This handbook aims to:\n\nbe a place to find and share useful resources, advice, good practice and tools for research technical work,\nsupport the development of key skills through training pathways that link to these resources,\nand help produce quality outputs by making good practice easy to find and follow.\n\nThere are already many excellent resources both within the University and on the web, so this handbook gives a minimal overview of each area and signposts where to find out more. Specific examples are often given where they’re adding something which isn’t said elsewhere or to provide something concrete to review. Almost all examples are recommendations or suggestions rather than known requirements for particular tools or good practice.",
     "crumbs": [
-      "Where to find/store things"
-    ]
-  },
-  {
-    "objectID": "where.html#github",
-    "href": "where.html#github",
-    "title": "Where to find/store things",
-    "section": "GitHub",
-    "text": "GitHub\nREG has a GitHub organisation with collective repositories which can be contributed to.\nCommunity repositories include:\n\nThis repository - the REG handbook which contains resources and training material for the REG community\nREG “Today I learned” repository - used to share new things within the REG group that would be useful for others (including our future selves!) to see.\n\nYou can request access by contacting jgi-reseng@bristol.ac.uk. Whilst at the University you can also access additional education benefits on GitHub.",
-    "crumbs": [
-      "Where to find/store things"
+      "Home"
     ]
   },
   {
@@ -70,6 +60,50 @@
     ]
   },
   {
+    "objectID": "tools/version-control.html",
+    "href": "tools/version-control.html",
+    "title": "Version control",
+    "section": "",
+    "text": "NoteCan you use cloud services?\n\n\n\nFor any project, you should always check whether using cloud services like GitHub and GitLab is suitable before you upload any code.\nIt may be, for instance, that the terms of a project mean the repo needs to be private (at least to begin with) or you need to consider what the licence terms need to be.",
+    "crumbs": [
+      "Tools",
+      "Version control"
+    ]
+  },
+  {
+    "objectID": "tools/version-control.html#git",
+    "href": "tools/version-control.html#git",
+    "title": "Version control",
+    "section": "Git",
+    "text": "Git\nGit can be used for version control to track and manage changes to code.\n\n\n\n\n\n\nTip\n\n\n\nFor collaborative work, committing frequently and following the principles of trunk-based development can help ensure this minimises code divergence.",
+    "crumbs": [
+      "Tools",
+      "Version control"
+    ]
+  },
+  {
+    "objectID": "tools/version-control.html#github",
+    "href": "tools/version-control.html#github",
+    "title": "Version control",
+    "section": "GitHub",
+    "text": "GitHub\nREG has a GitHub organisation that you can use to create collaborative repositories.\nYou can request access by contacting jgi-reseng@bristol.ac.uk. Whilst at the University you can also access additional education benefits on GitHub.\n\n\n\n\n\n\nNoteOrganisation or personal repo?\n\n\n\nUsing an organisation repo is recommended for larger or long-running projects. This is helpful for continuity if there is a change in the staff working on the project.\nFor smaller projects, a repo under your personal profile is fine.",
+    "crumbs": [
+      "Tools",
+      "Version control"
+    ]
+  },
+  {
+    "objectID": "tools/version-control.html#data",
+    "href": "tools/version-control.html#data",
+    "title": "Version control",
+    "section": "Data",
+    "text": "Data\nYou can also version control data but this is more unusual (raw or source data is generally considered read-only).\nOne data version control tool is DVC.",
+    "crumbs": [
+      "Tools",
+      "Version control"
+    ]
+  },
+  {
     "objectID": "tools/open-source.html",
     "href": "tools/open-source.html",
     "title": "Open source",
@@ -78,105 +112,6 @@
     "crumbs": [
       "Tools",
       "Open source"
-    ]
-  },
-  {
-    "objectID": "tools/computing-resources.html",
-    "href": "tools/computing-resources.html",
-    "title": "Computing resources",
-    "section": "",
-    "text": "NoteWhich resources can you use?\n\n\n\nYou should get permission before transferring data onto personal devices or third party cloud services, unless it is publicly available or open source.",
-    "crumbs": [
-      "Tools",
-      "Computing resources"
-    ]
-  },
-  {
-    "objectID": "tools/computing-resources.html#laptop",
-    "href": "tools/computing-resources.html#laptop",
-    "title": "Computing resources",
-    "section": "Laptop",
-    "text": "Laptop\nYour laptop will be supplied by the University. If you request a Windows or Mac device, this allows you to use desktop versions of the Office 365 apps.\nUsing your local machine for small projects (or those where you’d like to use other software locally) can allow easier working without context switching. For development, using a Unix-like environment can often make working on code easier. On Windows, you can use Windows Subsystem for Linux (WSL) for this.\n\n\n\n\n\n\nImportant\n\n\n\nAlways make sure your data is backed up. OneDrive syncing should be set up automatically on your device, although for users of WSL this requires additional set-up. 1\nFor most documents, the appropriate location on SharePoint is the best place to store things. You can add SharePoint shortcuts to your OneDrive, meaning those folders get synced too. Or you can sync entire SharePoint libraries, but this is often too much for the OneDrive sync client to handle!",
-    "crumbs": [
-      "Tools",
-      "Computing resources"
-    ]
-  },
-  {
-    "objectID": "tools/computing-resources.html#high-performance-computing-hpc-clusters",
-    "href": "tools/computing-resources.html#high-performance-computing-hpc-clusters",
-    "title": "Computing resources",
-    "section": "High Performance Computing (HPC) clusters",
-    "text": "High Performance Computing (HPC) clusters\nThe University runs the BluePebble HPC cluster.\nYou can apply for access to the University HPC.\nOnce granted access, you will need to be on campus or use the University VPN to connect to the HPC login servers before you can submit jobs.\nThere are also national HPC facilities for specific uses, for example JASMIN for environmental science.\n\n\n\n\n\n\nImportant\n\n\n\nThe HPC systems are not backed up and you need to transfer important files to GitHub or the RDSF.",
-    "crumbs": [
-      "Tools",
-      "Computing resources"
-    ]
-  },
-  {
-    "objectID": "tools/computing-resources.html#research-data-storage-facility-rdsf",
-    "href": "tools/computing-resources.html#research-data-storage-facility-rdsf",
-    "title": "Computing resources",
-    "section": "Research Data Storage Facility (RDSF)",
-    "text": "Research Data Storage Facility (RDSF)\nThe RDSF provides long-term data storage for research projects. Each user gets 5 TB of storage for free.\nIf you are a project’s principal investigator, you can apply for RDSF storage by becoming a data steward for your project.\nYou will need to be on campus or use the University VPN to connect to the RDSF. Depending on your project’s settings, this storage may also be accessible from HPC and/or other servers.",
-    "crumbs": [
-      "Tools",
-      "Computing resources"
-    ]
-  },
-  {
-    "objectID": "tools/computing-resources.html#other-servers",
-    "href": "tools/computing-resources.html#other-servers",
-    "title": "Computing resources",
-    "section": "Other servers",
-    "text": "Other servers\nSome projects and/or groups have access to their own server or custom VMs.\nDepending on the specific requirements, these could be used to host:\n\na Trusted Research Environment (TRE), commonly also called a data safe haven or secure research service (SRS),\nan externally-facing web server to provide data ingress/egress.",
-    "crumbs": [
-      "Tools",
-      "Computing resources"
-    ]
-  },
-  {
-    "objectID": "tools/computing-resources.html#footnotes",
-    "href": "tools/computing-resources.html#footnotes",
-    "title": "Computing resources",
-    "section": "Footnotes",
-    "text": "Footnotes\n\n\nThere is an unofficial OneDrive client for Linux that works under WSL. This can be used to selectively sync a WSL directory to OneDrive, for backup purposes.↩︎",
-    "crumbs": [
-      "Tools",
-      "Computing resources"
-    ]
-  },
-  {
-    "objectID": "tools/programming-languages.html",
-    "href": "tools/programming-languages.html",
-    "title": "Programming languages",
-    "section": "",
-    "text": "NoteWhich programming language should you use for a project?\n\n\n\nIf you’re starting a new project, it may be obvious which language is most suitable. For example, a researcher may already be comfortable with a particular one. Otherwise, it largely comes down to personal choice.\nMany research projects will focus on using a specific language such as Python or R, although it’s often worth becoming at least competent in several languages.",
-    "crumbs": [
-      "Tools",
-      "Programming languages"
-    ]
-  },
-  {
-    "objectID": "tools/programming-languages.html#interpreted-languages",
-    "href": "tools/programming-languages.html#interpreted-languages",
-    "title": "Programming languages",
-    "section": "Interpreted languages",
-    "text": "Interpreted languages\n\nPython and R are two of the most widely used programming languages for data science. They are easy to write, understand and have a large and well-established ecosystem for data science. R tends to be more commonly used in statistics and Python more common in machine learning (and general purpose programming).\nMATLAB is also widely used in engineering, mathematics and the physical sciences. It is commercial software, so you need a licence to use it (which the University has), although this may impact how easy it will be for others to re-use the code.\nSQL is used for processing data in relational databases. Used well, these databases can produce highly-optimised queries that can handle many records. They are particularly suited for handling data accessible via the web, with users simultaneously reading and writing records.",
-    "crumbs": [
-      "Tools",
-      "Programming languages"
-    ]
-  },
-  {
-    "objectID": "tools/programming-languages.html#compiled-languages",
-    "href": "tools/programming-languages.html#compiled-languages",
-    "title": "Programming languages",
-    "section": "Compiled languages",
-    "text": "Compiled languages\nSpecialised projects might have you writing code in a compiled language like C, C++ or Fortran. This is usually if you need to interact closely with the operating system or hardware or if execution time is more important than developer time.\nCommon languages include:\n\nRust: a fast and efficient language, aimed at producing reliable and safe code. It can be used to write low-level extensions for Python.\nFortran: often used for computationally intensive scientific computing. It supports arrays, matrices and complex numbers by default. It is simple and efficient and underpins libraries like SciPy. However because of its longevity, code you come across is often dated.\nC: a fast, portable and simple language. It is often used to write low-level extensions for Python. However, it can be error-prone. You might use it if you’re working on embedded systems like Arduino.\nC++: an extension of C that includes classes, templates and exceptions that you might be used to from higher-level languages. It can be very complicated and is often used for desktop applications, games and large-scale projects.",
-    "crumbs": [
-      "Tools",
-      "Programming languages"
     ]
   },
   {
@@ -232,6 +167,70 @@
     "crumbs": [
       "Tools",
       "Data visualisation and communication"
+    ]
+  },
+  {
+    "objectID": "tools/programming-languages.html",
+    "href": "tools/programming-languages.html",
+    "title": "Programming languages",
+    "section": "",
+    "text": "NoteWhich programming language should you use for a project?\n\n\n\nIf you’re starting a new project, it may be obvious which language is most suitable. For example, a researcher may already be comfortable with a particular one. Otherwise, it largely comes down to personal choice.\nMany research projects will focus on using a specific language such as Python or R, although it’s often worth becoming at least competent in several languages.",
+    "crumbs": [
+      "Tools",
+      "Programming languages"
+    ]
+  },
+  {
+    "objectID": "tools/programming-languages.html#interpreted-languages",
+    "href": "tools/programming-languages.html#interpreted-languages",
+    "title": "Programming languages",
+    "section": "Interpreted languages",
+    "text": "Interpreted languages\n\nPython and R are two of the most widely used programming languages for data science. They are easy to write, understand and have a large and well-established ecosystem for data science. R tends to be more commonly used in statistics and Python more common in machine learning (and general purpose programming).\nMATLAB is also widely used in engineering, mathematics and the physical sciences. It is commercial software, so you need a licence to use it (which the University has), although this may impact how easy it will be for others to re-use the code.\nSQL is used for processing data in relational databases. Used well, these databases can produce highly-optimised queries that can handle many records. They are particularly suited for handling data accessible via the web, with users simultaneously reading and writing records.",
+    "crumbs": [
+      "Tools",
+      "Programming languages"
+    ]
+  },
+  {
+    "objectID": "tools/programming-languages.html#compiled-languages",
+    "href": "tools/programming-languages.html#compiled-languages",
+    "title": "Programming languages",
+    "section": "Compiled languages",
+    "text": "Compiled languages\nSpecialised projects might have you writing code in a compiled language like C, C++ or Fortran. This is usually if you need to interact closely with the operating system or hardware or if execution time is more important than developer time.\nCommon languages include:\n\nRust: a fast and efficient language, aimed at producing reliable and safe code. It can be used to write low-level extensions for Python.\nFortran: often used for computationally intensive scientific computing. It supports arrays, matrices and complex numbers by default. It is simple and efficient and underpins libraries like SciPy. However because of its longevity, code you come across is often dated.\nC: a fast, portable and simple language. It is often used to write low-level extensions for Python. However, it can be error-prone. You might use it if you’re working on embedded systems like Arduino.\nC++: an extension of C that includes classes, templates and exceptions that you might be used to from higher-level languages. It can be very complicated and is often used for desktop applications, games and large-scale projects.",
+    "crumbs": [
+      "Tools",
+      "Programming languages"
+    ]
+  },
+  {
+    "objectID": "good-practice/index.html",
+    "href": "good-practice/index.html",
+    "title": "Good practice",
+    "section": "",
+    "text": "This section includes recommended good practice for working on projects. This includes general principles of approaching coding projects, coding good practice, types of documentation, guidance around writing style and quality assurance processes.",
+    "crumbs": [
+      "Good practice"
+    ]
+  },
+  {
+    "objectID": "good-practice/index.html#in-this-section",
+    "href": "good-practice/index.html#in-this-section",
+    "title": "Good practice",
+    "section": "",
+    "text": "This section includes recommended good practice for working on projects. This includes general principles of approaching coding projects, coding good practice, types of documentation, guidance around writing style and quality assurance processes.",
+    "crumbs": [
+      "Good practice"
+    ]
+  },
+  {
+    "objectID": "good-practice/writing.html",
+    "href": "good-practice/writing.html",
+    "title": "Writing style",
+    "section": "",
+    "text": "The University writing guidance contains:\n\nInclusive writing guide, including using short sentences, avoiding complicated language and defining acronyms the first time they’re used.\nHouse style guide, including the use of UK English, common terminology like dates and figures, punctuation and formatting.",
+    "crumbs": [
+      "Good practice",
+      "Writing style"
     ]
   },
   {
@@ -301,23 +300,69 @@
     ]
   },
   {
-    "objectID": "good-practice/index.html",
-    "href": "good-practice/index.html",
-    "title": "Good practice",
+    "objectID": "good-practice/solution-design.html",
+    "href": "good-practice/solution-design.html",
+    "title": "Solution design",
     "section": "",
-    "text": "This section includes recommended good practice for working on projects. This includes general principles of approaching coding projects, coding good practice, types of documentation, guidance around writing style and quality assurance processes.",
+    "text": "Solution design covers how you plan and structure your approach to a problem, from understanding what is needed through to choosing tools and organising the code, data and analysis.\nAn important aspect of this is adhering to code quality best practices and considering how to fold these into your solution.",
     "crumbs": [
-      "Good practice"
+      "Good practice",
+      "Solution design"
     ]
   },
   {
-    "objectID": "good-practice/index.html#in-this-section",
-    "href": "good-practice/index.html#in-this-section",
-    "title": "Good practice",
-    "section": "",
-    "text": "This section includes recommended good practice for working on projects. This includes general principles of approaching coding projects, coding good practice, types of documentation, guidance around writing style and quality assurance processes.",
+    "objectID": "good-practice/solution-design.html#a-realistic-starting-point",
+    "href": "good-practice/solution-design.html#a-realistic-starting-point",
+    "title": "Solution design",
+    "section": "A realistic starting point",
+    "text": "A realistic starting point\nNot all code needs to meet the same standard from the outset. Exploratory work, such as prototyping analysis in a Jupyter notebook or creating a quick script, is often about getting something working quickly, which is often a reasonable trade-off to make.\nOne way to consider this is as technical debt: taking shortcuts now to make faster progress, knowing there will likely need to be some tidy up later. A small amount of debt is fine, but this can build up “interest” over time: code becomes harder to understand, change or reuse, and bugs become easier to introduce and harder to spot.\nSome signs it may be time to review the code and consider how to “pay back” some of the debt:\n\nyou’re copying and pasting the same code in several places,\nyou find it hard to remember how or why something works.\nthe code is being reused, shared or handed over to someone else,\nthe results are going to be published or relied on for decisions,\n\nAt that point, the practices below can help make the code easier to maintain.",
     "crumbs": [
-      "Good practice"
+      "Good practice",
+      "Solution design"
+    ]
+  },
+  {
+    "objectID": "good-practice/solution-design.html#structuring-analysis-for-reproducibility",
+    "href": "good-practice/solution-design.html#structuring-analysis-for-reproducibility",
+    "title": "Solution design",
+    "section": "Structuring analysis for reproducibility",
+    "text": "Structuring analysis for reproducibility\nWhen structuring an analysis pipeline, one suggestion is to structure your project so that:\n\nraw data is read-only,\nall your outputs are disposable,\n(if possible) a small number of commands can re-run all your analysis and reproduce all the outputs from scratch.\n\n\n\n\n\n\n\nTip\n\n\n\nIn some situations it can be difficult to produce an easily reproducible pipeline. For example when using HPC, code often needs to be run across different systems and different environments. This is fine – just ensure there is enough documentation so that it is technically possible for someone to reproduce your work.\n\n\nThere are also many templates for data science projects in particular. One such template is the govcookiecutter and its associated blog post.",
+    "crumbs": [
+      "Good practice",
+      "Solution design"
+    ]
+  },
+  {
+    "objectID": "good-practice/solution-design.html#code-style",
+    "href": "good-practice/solution-design.html#code-style",
+    "title": "Solution design",
+    "section": "Code style",
+    "text": "Code style\nOne available guide on code style is the Government Analysis Function guidance on “Quality assurance of code for analysis and research” produced by the ONS, also known as the Duck Book.\nTwo pages which can be highlighted here are:\n\nmodular code,\nreadable code.\n\nThis contains recommendations on (amongst other things) naming conventions, style and formatting.\n\n\n\n\n\n\nTipTips\n\n\n\n\nBlack is a tool which can be used to apply PEP-8 formatting to Python code.\nRStudio can reformat your R code automatically (Ctrl-Shift-A by default).",
+    "crumbs": [
+      "Good practice",
+      "Solution design"
+    ]
+  },
+  {
+    "objectID": "good-practice/solution-design.html#checking-your-code-works",
+    "href": "good-practice/solution-design.html#checking-your-code-works",
+    "title": "Solution design",
+    "section": "Checking your code works",
+    "text": "Checking your code works\nCode validation is an important part of ensuring your solution works as intended. This doesn’t have to start with a full test suite: even simple checks can catch problems early, and these can be built on as the code matures.\nSome ways to check your code include:\n\nrunning it on a small sample of data where you already know what the output should be,\nchecking intermediate results look sensible (e.g. the number of rows, ranges of values or missing data),\nwriting automated tests which check that individual functions behave as expected, for example using pytest for Python or testthat for R.\n\nAutomated tests become more valuable as code is reused, shared or changed, as they make it easier to spot when something has broken. They can also be run automatically whenever changes are made, for example using GitHub Actions.\nSee the Turing Way’s guide to code testing for an introduction to the different types of testing and how to get started.",
+    "crumbs": [
+      "Good practice",
+      "Solution design"
+    ]
+  },
+  {
+    "objectID": "good-practice/documentation.html",
+    "href": "good-practice/documentation.html",
+    "title": "Documentation style",
+    "section": "",
+    "text": "Within a project, it is recommended to ensure this has:\n\nproject documentation: as a minimum a README.txt,\ncode documentation: including inline comments, function, class and module docstrings.\n\nThese links are to the Duck Book which is introduced in the Code style section.\nThe documentation should allow another data scientist (or you in a few years’ time!) to understand and pick up your work.\nIt is helpful to think of documentation as falling into one of four modes:\n\ntutorials: learning-oriented lessons that take the reader by the hand through a series of steps to complete a project of some kind,\nhow-to guides: goal-oriented directions that take the reader through the steps required to solve a real-world problem,\nreference guides: information-oriented technical descriptions of the machinery and how to operate it,\nexplanation: understanding-oriented discussion that clarifies and illuminates a particular topic.\n\nThere is a great breakdown of these four areas on the Diátaxis website.",
+    "crumbs": [
+      "Good practice",
+      "Documentation style"
     ]
   },
   {
@@ -343,124 +388,69 @@
     ]
   },
   {
-    "objectID": "good-practice/writing.html",
-    "href": "good-practice/writing.html",
-    "title": "Writing style",
+    "objectID": "tools/computing-resources.html",
+    "href": "tools/computing-resources.html",
+    "title": "Computing resources",
     "section": "",
-    "text": "The University writing guidance contains:\n\nInclusive writing guide, including using short sentences, avoiding complicated language and defining acronyms the first time they’re used.\nHouse style guide, including the use of UK English, common terminology like dates and figures, punctuation and formatting.",
-    "crumbs": [
-      "Good practice",
-      "Writing style"
-    ]
-  },
-  {
-    "objectID": "good-practice/code.html",
-    "href": "good-practice/code.html",
-    "title": "Code style",
-    "section": "",
-    "text": "One available guide on code style is the Government Analysis Function guidance on “Quality assurance of code for analysis and research” produced by the ONS, also known as the Duck Book.\nTwo pages which can be highlighted here are:\nThis contains recommendations on (amongst other things) naming conventions, style and formatting.",
-    "crumbs": [
-      "Good practice",
-      "Code style"
-    ]
-  },
-  {
-    "objectID": "good-practice/code.html#structuring-analysis-for-reproducibility",
-    "href": "good-practice/code.html#structuring-analysis-for-reproducibility",
-    "title": "Code style",
-    "section": "Structuring analysis for reproducibility",
-    "text": "Structuring analysis for reproducibility\nWhen structuring an analysis pipeline, one suggestion is to structure your project so that:\n\nraw data is read-only,\nall your outputs are disposable,\n(if possible) a small number of commands can re-run all your analysis and reproduce all the outputs from scratch.\n\n\n\n\n\n\n\nTip\n\n\n\nIn some situations it can be difficult to produce an easily reproducible pipeline. For example when using HPC, code often needs to be run across different systems and different environments. This is fine – just ensure there is enough documentation so that it is technically possible for someone to reproduce your work.\n\n\nThere are also many templates for data science projects in particular. One such template is the govcookiecutter and its associated blog post.",
-    "crumbs": [
-      "Good practice",
-      "Code style"
-    ]
-  },
-  {
-    "objectID": "good-practice/documentation.html",
-    "href": "good-practice/documentation.html",
-    "title": "Documentation style",
-    "section": "",
-    "text": "Within a project, it is recommended to ensure this has:\n\nproject documentation: as a minimum a README.txt,\ncode documentation: including inline comments, function, class and module docstrings.\n\nThese links are to the Duck Book which is introduced in the Code style section.\nThe documentation should allow another data scientist (or you in a few years’ time!) to understand and pick up your work.\nIt is helpful to think of documentation as falling into one of four modes:\n\ntutorials: learning-oriented lessons that take the reader by the hand through a series of steps to complete a project of some kind,\nhow-to guides: goal-oriented directions that take the reader through the steps required to solve a real-world problem,\nreference guides: information-oriented technical descriptions of the machinery and how to operate it,\nexplanation: understanding-oriented discussion that clarifies and illuminates a particular topic.\n\nThere is a great breakdown of these four areas on the Diátaxis website.",
-    "crumbs": [
-      "Good practice",
-      "Documentation style"
-    ]
-  },
-  {
-    "objectID": "tools/version-control.html",
-    "href": "tools/version-control.html",
-    "title": "Version control",
-    "section": "",
-    "text": "NoteCan you use cloud services?\n\n\n\nFor any project, you should always check whether using cloud services like GitHub and GitLab is suitable before you upload any code.\nIt may be, for instance, that the terms of a project mean the repo needs to be private (at least to begin with) or you need to consider what the licence terms need to be.",
+    "text": "NoteWhich resources can you use?\n\n\n\nYou should get permission before transferring data onto personal devices or third party cloud services, unless it is publicly available or open source.",
     "crumbs": [
       "Tools",
-      "Version control"
+      "Computing resources"
     ]
   },
   {
-    "objectID": "tools/version-control.html#git",
-    "href": "tools/version-control.html#git",
-    "title": "Version control",
-    "section": "Git",
-    "text": "Git\nGit can be used for version control to track and manage changes to code.\n\n\n\n\n\n\nTip\n\n\n\nFor collaborative work, committing frequently and following the principles of trunk-based development can help ensure this minimises code divergence.",
+    "objectID": "tools/computing-resources.html#laptop",
+    "href": "tools/computing-resources.html#laptop",
+    "title": "Computing resources",
+    "section": "Laptop",
+    "text": "Laptop\nYour laptop will be supplied by the University. If you request a Windows or Mac device, this allows you to use desktop versions of the Office 365 apps.\nUsing your local machine for small projects (or those where you’d like to use other software locally) can allow easier working without context switching. For development, using a Unix-like environment can often make working on code easier. On Windows, you can use Windows Subsystem for Linux (WSL) for this.\n\n\n\n\n\n\nImportant\n\n\n\nAlways make sure your data is backed up. OneDrive syncing should be set up automatically on your device, although for users of WSL this requires additional set-up. 1\nFor most documents, the appropriate location on SharePoint is the best place to store things. You can add SharePoint shortcuts to your OneDrive, meaning those folders get synced too. Or you can sync entire SharePoint libraries, but this is often too much for the OneDrive sync client to handle!",
     "crumbs": [
       "Tools",
-      "Version control"
+      "Computing resources"
     ]
   },
   {
-    "objectID": "tools/version-control.html#github",
-    "href": "tools/version-control.html#github",
-    "title": "Version control",
-    "section": "GitHub",
-    "text": "GitHub\nREG has a GitHub organisation that you can use to create collaborative repositories.\nYou can request access by contacting jgi-reseng@bristol.ac.uk. Whilst at the University you can also access additional education benefits on GitHub.\n\n\n\n\n\n\nNoteOrganisation or personal repo?\n\n\n\nUsing an organisation repo is recommended for larger or long-running projects. This is helpful for continuity if there is a change in the staff working on the project.\nFor smaller projects, a repo under your personal profile is fine.",
+    "objectID": "tools/computing-resources.html#high-performance-computing-hpc-clusters",
+    "href": "tools/computing-resources.html#high-performance-computing-hpc-clusters",
+    "title": "Computing resources",
+    "section": "High Performance Computing (HPC) clusters",
+    "text": "High Performance Computing (HPC) clusters\nThe University runs the BluePebble HPC cluster.\nYou can apply for access to the University HPC.\nOnce granted access, you will need to be on campus or use the University VPN to connect to the HPC login servers before you can submit jobs.\nThere are also national HPC facilities for specific uses, for example JASMIN for environmental science.\n\n\n\n\n\n\nImportant\n\n\n\nThe HPC systems are not backed up and you need to transfer important files to GitHub or the RDSF.",
     "crumbs": [
       "Tools",
-      "Version control"
+      "Computing resources"
     ]
   },
   {
-    "objectID": "tools/version-control.html#data",
-    "href": "tools/version-control.html#data",
-    "title": "Version control",
-    "section": "Data",
-    "text": "Data\nYou can also version control data but this is more unusual (raw or source data is generally considered read-only).\nOne data version control tool is DVC.",
+    "objectID": "tools/computing-resources.html#research-data-storage-facility-rdsf",
+    "href": "tools/computing-resources.html#research-data-storage-facility-rdsf",
+    "title": "Computing resources",
+    "section": "Research Data Storage Facility (RDSF)",
+    "text": "Research Data Storage Facility (RDSF)\nThe RDSF provides long-term data storage for research projects. Each user gets 5 TB of storage for free.\nIf you are a project’s principal investigator, you can apply for RDSF storage by becoming a data steward for your project.\nYou will need to be on campus or use the University VPN to connect to the RDSF. Depending on your project’s settings, this storage may also be accessible from HPC and/or other servers.",
     "crumbs": [
       "Tools",
-      "Version control"
+      "Computing resources"
     ]
   },
   {
-    "objectID": "tools/other.html",
-    "href": "tools/other.html",
-    "title": "Other tools",
-    "section": "",
-    "text": "Command history searching improvements: fzf, history scrolling\nFile searching: ripgrep\nFile viewing: bat\nCommand help: tldr",
+    "objectID": "tools/computing-resources.html#other-servers",
+    "href": "tools/computing-resources.html#other-servers",
+    "title": "Computing resources",
+    "section": "Other servers",
+    "text": "Other servers\nSome projects and/or groups have access to their own server or custom VMs.\nDepending on the specific requirements, these could be used to host:\n\na Trusted Research Environment (TRE), commonly also called a data safe haven or secure research service (SRS),\nan externally-facing web server to provide data ingress/egress.",
     "crumbs": [
       "Tools",
-      "Other tools"
+      "Computing resources"
     ]
   },
   {
-    "objectID": "tools/other.html#command-line-enhancements",
-    "href": "tools/other.html#command-line-enhancements",
-    "title": "Other tools",
-    "section": "",
-    "text": "Command history searching improvements: fzf, history scrolling\nFile searching: ripgrep\nFile viewing: bat\nCommand help: tldr",
+    "objectID": "tools/computing-resources.html#footnotes",
+    "href": "tools/computing-resources.html#footnotes",
+    "title": "Computing resources",
+    "section": "Footnotes",
+    "text": "Footnotes\n\n\nThere is an unofficial OneDrive client for Linux that works under WSL. This can be used to selectively sync a WSL directory to OneDrive, for backup purposes.↩︎",
     "crumbs": [
       "Tools",
-      "Other tools"
-    ]
-  },
-  {
-    "objectID": "tools/other.html#online-tools",
-    "href": "tools/other.html#online-tools",
-    "title": "Other tools",
-    "section": "Online tools",
-    "text": "Online tools\n\nDiagramming: draw.io, Mermaid\nWhiteboards: Excalidraw, tldraw",
-    "crumbs": [
-      "Tools",
-      "Other tools"
+      "Computing resources"
     ]
   },
   {
@@ -505,6 +495,39 @@
     "crumbs": [
       "Tools",
       "Scientific libraries and tools"
+    ]
+  },
+  {
+    "objectID": "tools/other.html",
+    "href": "tools/other.html",
+    "title": "Other tools",
+    "section": "",
+    "text": "Command history searching improvements: fzf, history scrolling\nFile searching: ripgrep\nFile viewing: bat\nCommand help: tldr",
+    "crumbs": [
+      "Tools",
+      "Other tools"
+    ]
+  },
+  {
+    "objectID": "tools/other.html#command-line-enhancements",
+    "href": "tools/other.html#command-line-enhancements",
+    "title": "Other tools",
+    "section": "",
+    "text": "Command history searching improvements: fzf, history scrolling\nFile searching: ripgrep\nFile viewing: bat\nCommand help: tldr",
+    "crumbs": [
+      "Tools",
+      "Other tools"
+    ]
+  },
+  {
+    "objectID": "tools/other.html#online-tools",
+    "href": "tools/other.html#online-tools",
+    "title": "Other tools",
+    "section": "Online tools",
+    "text": "Online tools\n\nDiagramming: draw.io, Mermaid\nWhiteboards: Excalidraw, tldraw",
+    "crumbs": [
+      "Tools",
+      "Other tools"
     ]
   },
   {
@@ -574,6 +597,36 @@
     ]
   },
   {
+    "objectID": "where.html",
+    "href": "where.html",
+    "title": "Where to find/store things",
+    "section": "",
+    "text": "The Research Engineering Group (REG) SharePoint contains key documents and resources related to REG, including details of meetings, presentations and reading group material. Access to the REG SharePoint can be granted if you have an opportunity to contribute to this shared resource.",
+    "crumbs": [
+      "Where to find/store things"
+    ]
+  },
+  {
+    "objectID": "where.html#sharepoint",
+    "href": "where.html#sharepoint",
+    "title": "Where to find/store things",
+    "section": "",
+    "text": "The Research Engineering Group (REG) SharePoint contains key documents and resources related to REG, including details of meetings, presentations and reading group material. Access to the REG SharePoint can be granted if you have an opportunity to contribute to this shared resource.",
+    "crumbs": [
+      "Where to find/store things"
+    ]
+  },
+  {
+    "objectID": "where.html#github",
+    "href": "where.html#github",
+    "title": "Where to find/store things",
+    "section": "GitHub",
+    "text": "GitHub\nREG has a GitHub organisation with collective repositories which can be contributed to.\nCommunity repositories include:\n\nThis repository - the REG handbook which contains resources and training material for the REG community\nREG “Today I learned” repository - used to share new things within the REG group that would be useful for others (including our future selves!) to see.\n\nYou can request access by contacting jgi-reseng@bristol.ac.uk. Whilst at the University you can also access additional education benefits on GitHub.",
+    "crumbs": [
+      "Where to find/store things"
+    ]
+  },
+  {
     "objectID": "thanks.html",
     "href": "thanks.html",
     "title": "Acknowledgements",
@@ -581,26 +634,6 @@
     "text": "We thank all those that have contributed to this handbook:\n\nJames Thomas\nRichard Lane\n\nWe are also grateful to the Our Handbook project and the Duck Book for inspiration.",
     "crumbs": [
       "Acknowledgements"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Welcome to the Research Engineering Handbook",
-    "section": "",
-    "text": "This handbook aims to:\n\nbe a place to find and share useful resources, advice, good practice and tools for research technical work,\nsupport the development of key skills through training pathways that link to these resources,\nand help produce quality outputs by making good practice easy to find and follow.\n\nThere are already many excellent resources both within the University and on the web, so this handbook gives a minimal overview of each area and signposts where to find out more. Specific examples are often given where they’re adding something which isn’t said elsewhere or to provide something concrete to review. Almost all examples are recommendations or suggestions rather than known requirements for particular tools or good practice.",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "index.html#purpose-of-the-handbook",
-    "href": "index.html#purpose-of-the-handbook",
-    "title": "Welcome to the Research Engineering Handbook",
-    "section": "",
-    "text": "This handbook aims to:\n\nbe a place to find and share useful resources, advice, good practice and tools for research technical work,\nsupport the development of key skills through training pathways that link to these resources,\nand help produce quality outputs by making good practice easy to find and follow.\n\nThere are already many excellent resources both within the University and on the web, so this handbook gives a minimal overview of each area and signposts where to find out more. Specific examples are often given where they’re adding something which isn’t said elsewhere or to provide something concrete to review. Almost all examples are recommendations or suggestions rather than known requirements for particular tools or good practice.",
-    "crumbs": [
-      "Home"
     ]
   }
 ]

@@ -2,12 +2,12 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Code style – Research Engineering Handbook</title>
+<title>Solution design – Research Engineering Handbook</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -43,10 +43,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-269274033a60822b82f6f4150f810f01.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-b853224467d585040d50d12fb76f4dc0.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -99,7 +99,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../good-practice/index.html">Good practice</a></li><li class="breadcrumb-item"><a href="../good-practice/code.html">Code style</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../good-practice/index.html">Good practice</a></li><li class="breadcrumb-item"><a href="../good-practice/solution-design.html">Solution design</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -199,8 +199,8 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="../good-practice/code.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Code style</span></a>
+  <a href="../good-practice/solution-design.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Solution design</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -251,16 +251,19 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul>
-  <li><a href="#structuring-analysis-for-reproducibility" id="toc-structuring-analysis-for-reproducibility" class="nav-link active" data-scroll-target="#structuring-analysis-for-reproducibility">Structuring analysis for reproducibility</a></li>
+  <li><a href="#a-realistic-starting-point" id="toc-a-realistic-starting-point" class="nav-link active" data-scroll-target="#a-realistic-starting-point">A realistic starting point</a></li>
+  <li><a href="#structuring-analysis-for-reproducibility" id="toc-structuring-analysis-for-reproducibility" class="nav-link" data-scroll-target="#structuring-analysis-for-reproducibility">Structuring analysis for reproducibility</a></li>
+  <li><a href="#code-style" id="toc-code-style" class="nav-link" data-scroll-target="#code-style">Code style</a></li>
+  <li><a href="#checking-your-code-works" id="toc-checking-your-code-works" class="nav-link" data-scroll-target="#checking-your-code-works">Checking your code works</a></li>
   </ul>
-<div class="toc-actions"><ul><li><a href="https://github.com/Bristol-REG/handbook/edit/main/good-practice/code.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Bristol-REG/handbook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
+<div class="toc-actions"><ul><li><a href="https://github.com/Bristol-REG/handbook/edit/main/good-practice/solution-design.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Bristol-REG/handbook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></nav>
     </div>
 <!-- main -->
 <main class="content" id="quarto-document-content" tabindex="-1">
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../good-practice/index.html">Good practice</a></li><li class="breadcrumb-item"><a href="../good-practice/code.html">Code style</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="../good-practice/index.html">Good practice</a></li><li class="breadcrumb-item"><a href="../good-practice/solution-design.html">Solution design</a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title">Code style</h1>
+<h1 class="title">Solution design</h1>
 </div>
 
 
@@ -277,6 +280,60 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
+<p>Solution design covers how you plan and structure your approach to a problem, from understanding what is needed through to choosing tools and organising the code, data and analysis.</p>
+<p>An important aspect of this is adhering to code quality best practices and considering how to fold these into your solution.</p>
+<p><span id="solution-design-key-resource"></span></p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Tip</span>Key resource
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>The key resource for this skill is <a href="https://everse.software/RSQKit/">Research Software Quality Toolkit (RSQKit)</a>. If you’re following a training pathway it is recommended to focus on the <a href="https://everse.software/RSQKit/quality">“Quality of Research Software”</a> section and to choose one of the <a href="https://everse.software/RSQKit/research_software_stories">Research Software Stories</a> to consider.</p>
+</div>
+</div>
+<section id="a-realistic-starting-point" class="level2">
+<h2 class="anchored" data-anchor-id="a-realistic-starting-point">A realistic starting point</h2>
+<p>Not all code needs to meet the same standard from the outset. Exploratory work, such as prototyping analysis in a Jupyter notebook or creating a quick script, is often about getting something working quickly, which is often a reasonable trade-off to make.</p>
+<p>One way to consider this is as <a href="https://martinfowler.com/bliki/TechnicalDebt.html">technical debt</a>: taking shortcuts now to make faster progress, knowing there will likely need to be some tidy up later. A small amount of debt is fine, but this can build up “interest” over time: code becomes harder to understand, change or reuse, and bugs become easier to introduce and harder to spot.</p>
+<p>Some signs it may be time to review the code and consider how to “pay back” some of the debt:</p>
+<ul>
+<li>you’re copying and pasting the same code in several places,</li>
+<li>you find it hard to remember how or why something works.</li>
+<li>the code is being reused, shared or handed over to someone else,</li>
+<li>the results are going to be published or relied on for decisions,</li>
+</ul>
+<p>At that point, the practices below can help make the code easier to maintain.</p>
+</section>
+<section id="structuring-analysis-for-reproducibility" class="level2">
+<h2 class="anchored" data-anchor-id="structuring-analysis-for-reproducibility">Structuring analysis for reproducibility</h2>
+<p>When structuring an analysis pipeline, one suggestion is to <a href="https://best-practice-and-impact.github.io/qa-of-code-guidance/project_structure.html">structure your project</a> so that:</p>
+<ul>
+<li>raw data is read-only,</li>
+<li>all your outputs are disposable,</li>
+<li>(if possible) a small number of commands can re-run all your analysis and reproduce all the outputs from scratch.</li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<p>In some situations it can be difficult to produce an <em>easily</em> reproducible pipeline. For example when using HPC, code often needs to be run across different systems and different environments. This is fine – just ensure there is enough documentation so that it is <em>technically possible</em> for someone to reproduce your work.</p>
+</div>
+</div>
+<p>There are also many templates for data science projects in particular. One such template is the <a href="https://best-practice-and-impact.github.io/govcookiecutter/">govcookiecutter</a> and <a href="https://dataingovernment.blog.gov.uk/2021/07/20/govcookiecutter-a-template-for-data-science-projects/">its associated blog post</a>.</p>
+</section>
+<section id="code-style" class="level2">
+<h2 class="anchored" data-anchor-id="code-style">Code style</h2>
 <p>One available guide on code style is the Government Analysis Function guidance on “Quality assurance of code for analysis and research” produced by the ONS, also known as <a href="https://best-practice-and-impact.github.io/qa-of-code-guidance/" id="duck-book">the Duck Book</a>.</p>
 <p>Two pages which can be highlighted here are:</p>
 <ul>
@@ -300,28 +357,18 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 </div>
 </div>
-<section id="structuring-analysis-for-reproducibility" class="level2">
-<h2 class="anchored" data-anchor-id="structuring-analysis-for-reproducibility">Structuring analysis for reproducibility</h2>
-<p>When structuring an analysis pipeline, one suggestion is to <a href="https://best-practice-and-impact.github.io/qa-of-code-guidance/project_structure.html">structure your project</a> so that:</p>
+</section>
+<section id="checking-your-code-works" class="level2">
+<h2 class="anchored" data-anchor-id="checking-your-code-works">Checking your code works</h2>
+<p>Code validation is an important part of ensuring your solution works as intended. This doesn’t have to start with a full test suite: even simple checks can catch problems early, and these can be built on as the code matures.</p>
+<p>Some ways to check your code include:</p>
 <ul>
-<li>raw data is read-only,</li>
-<li>all your outputs are disposable,</li>
-<li>(if possible) a small number of commands can re-run all your analysis and reproduce all the outputs from scratch.</li>
+<li>running it on a small sample of data where you already know what the output should be,</li>
+<li>checking intermediate results look sensible (e.g.&nbsp;the number of rows, ranges of values or missing data),</li>
+<li>writing automated tests which check that individual functions behave as expected, for example using <a href="https://docs.pytest.org/"><code>pytest</code></a> for Python or <a href="https://testthat.r-lib.org/"><code>testthat</code></a> for R.</li>
 </ul>
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-Tip
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p>In some situations it can be difficult to produce an <em>easily</em> reproducible pipeline. For example when using HPC, code often needs to be run across different systems and different environments. This is fine – just ensure there is enough documentation so that it is <em>technically possible</em> for someone to reproduce your work.</p>
-</div>
-</div>
-<p>There are also many templates for data science projects in particular. One such template is the <a href="https://best-practice-and-impact.github.io/govcookiecutter/">govcookiecutter</a> and <a href="https://dataingovernment.blog.gov.uk/2021/07/20/govcookiecutter-a-template-for-data-science-projects/">its associated blog post</a>.</p>
+<p>Automated tests become more valuable as code is reused, shared or changed, as they make it easier to spot when something has broken. They can also be run automatically whenever changes are made, for example using <a href="https://github.com/features/actions">GitHub Actions</a>.</p>
+<p>See the Turing Way’s guide to <a href="https://book.the-turing-way.org/reproducible-research/testing">code testing</a> for an introduction to the different types of testing and how to get started.</p>
 
 
 </section>
@@ -811,7 +858,7 @@ Tip
 </div>   
     <div class="nav-footer-center">
       &nbsp;
-    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/Bristol-REG/handbook/edit/main/good-practice/code.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Bristol-REG/handbook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
+    <div class="toc-actions d-sm-block d-md-none"><ul><li><a href="https://github.com/Bristol-REG/handbook/edit/main/good-practice/solution-design.qmd" class="toc-action"><i class="bi bi-github"></i>Edit this page</a></li><li><a href="https://github.com/Bristol-REG/handbook/issues/new" class="toc-action"><i class="bi empty"></i>Report an issue</a></li></ul></div></div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">
