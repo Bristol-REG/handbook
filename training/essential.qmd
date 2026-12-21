@@ -10,8 +10,8 @@ The essential pathway aims to collect together a set of skills which are relevan
 For this, we have made use of a [skills framework](skills-framework.qmd) and some linked resources, considering a minimal set of skills needed for someone working on an RTP project. We have highlighted the following areas:
 
 1. Communication
-2. Task and time management
-3. Solution design
+2. Solution design
+3. Task and time management
 4. Role-specific technical skill
 
 ## Skills
@@ -45,17 +45,17 @@ Based on these broad areas, we have selected the following [skills and competenc
     </tr>
     <tr>
       <td>2</td>
-      <td>Task and time management</td>
-      <td><a href="https://directframework.com/framework/skills/task-management/">Task management</a></td>
-      <td>Ability to effectively identify, break down, organise, assign, prioritise and track tasks and the use of resources (time, money and human resources) to ensure goals are achieved efficiently, within scope, and on schedule.</td>
-      <td><a href="../good-practice/task-management.qmd">Good practices: Task management</a></td>
-    </tr>
-    <tr>
-      <td>3</td>
       <td>Solution design</td>
       <td><a href="https://directframework.com/framework/skills/good-software-practices/">Good software practices</a></td>
       <td>Understanding of and expertise in developing and maintaining software that adheres to the "good" software practices and knowledge of tools that test for them.</td>
       <td><a href="../good-practice/solution-design.qmd">Good practices: Solution Design</a></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>Task and time management</td>
+      <td><a href="https://directframework.com/framework/skills/task-management/">Task management</a></td>
+      <td>Ability to effectively identify, break down, organise, assign, prioritise and track tasks and the use of resources (time, money and human resources) to ensure goals are achieved efficiently, within scope, and on schedule.</td>
+      <td><a href="../good-practice/task-management.qmd">Good practices: Task management</a></td>
     </tr>
     <tr>
       <td>4</td>
