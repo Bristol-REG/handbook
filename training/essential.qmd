@@ -18,18 +18,59 @@ For this, we have made use of a [skills framework](skills-framework.qmd) and som
 
 Based on these broad areas, we have selected the following [skills and competencies](https://directframework.com/framework/skills_and_competencies/) from the skills framework:
 
-|     | Skill | Description | Resources |
-|-----|-------|-------------|-----------|
-| 1 | [Software requirements](https://directframework.com/framework/skills/software-requirements/) | Ability to effectively elicit, analyse and document the needs and requirements of stakeholders, translating them into a clear and actionable set of software specifications. | [User Interviews 101](https://www.nngroup.com/articles/user-interviews/) |
-| 2 | [Task management](https://directframework.com/framework/skills/task-management/) | Ability to effectively identify, break down, organise, assign, prioritise and track tasks and the use of resources (time, money and human resources) to ensure goals are achieved efficiently, within scope, and on schedule. | [Good practices: Task management](../good-practice/task-management.qmd) |
-| 3 | [Good software practices](https://directframework.com/framework/skills/good-software-practices/) | Understanding of and expertise in developing and maintaining software that adheres to the "good" software practices and knowledge of tools that test for them. | [Good practices: Solution Design](../good-practice/solution-design.qmd) |
-| 4 | Your choice of technical skill | Choose one skill relevant to your role you'd like to learn more about from [Information and data technologies](https://directframework.com/framework/skills_and_competencies/#information-and-data-technologies), [Software design and development](https://directframework.com/framework/skills_and_competencies/#software-design-and-development) or [Digital research infrastructures](https://directframework.com/framework/skills_and_competencies/#digital-research-infrastructures). | *Check the DIRECT learning resources page for the chosen skill* |
-|  |                                 | e.g. For Data science and analytics: [Data and statistical analysis](https://directframework.com/framework/skills/data-and-statistical-analysis/) |  |
-|  |                                 | e.g. For Cloud infrastructure: [Virtualisation and container infrastructure](https://directframework.com/framework/skills/virtualisation-and-container-infrastructure/) |  |
-|  |                                 | e.g. For HPC infrastructure: [Job scheduling and resource management](https://directframework.com/framework/skills/job-scheduling-and-resource-management/) |  |
-
-: {tbl-colwidths="[5,20,55,20]"}
-
+<table class="table">
+  <colgroup>
+    <col style="width: 5%">
+    <col style="width: 20%">
+    <col style="width: 55%">
+    <col style="width: 20%">
+  </colgroup>
+  <thead>
+    <tr>
+      <th></th>
+      <th>Skill</th>
+      <th>Description</th>
+      <th>Resources</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td><a href="https://directframework.com/framework/skills/software-requirements/">Software requirements</a></td>
+      <td>Ability to effectively elicit, analyse and document the needs and requirements of stakeholders, translating them into a clear and actionable set of software specifications.</td>
+      <td><a href="https://www.nngroup.com/articles/user-interviews/">User Interviews 101</a></td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td><a href="https://directframework.com/framework/skills/task-management/">Task management</a></td>
+      <td>Ability to effectively identify, break down, organise, assign, prioritise and track tasks and the use of resources (time, money and human resources) to ensure goals are achieved efficiently, within scope, and on schedule.</td>
+      <td><a href="../good-practice/task-management.qmd">Good practices: Task management</a></td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td><a href="https://directframework.com/framework/skills/good-software-practices/">Good software practices</a></td>
+      <td>Understanding of and expertise in developing and maintaining software that adheres to the "good" software practices and knowledge of tools that test for them.</td>
+      <td><a href="../good-practice/solution-design.qmd">Good practices: Solution Design</a></td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>Your choice of technical skill</td>
+      <td>
+        <p>
+            Choose one skill relevant to your role you'd like to learn more about from <a href="https://directframework.com/framework/skills_and_competencies/#information-and-data-technologies">Information and data technologies</a>,
+            <a href="https://directframework.com/framework/skills_and_competencies/#software-design-and-development">Software design and development</a>
+            or <a href="https://directframework.com/framework/skills_and_competencies/#digital-research-infrastructures">Digital research infrastructures</a>.
+        </p>
+        <ul>
+          <li>e.g. For Data science and analytics: <a href="https://directframework.com/framework/skills/data-and-statistical-analysis/">Data and statistical analysis</a></li>
+          <li>e.g. For Cloud infrastructure: <a href="https://directframework.com/framework/skills/virtualisation-and-container-infrastructure/">Virtualisation and container infrastructure</a></li>
+          <li>e.g. For HPC infrastructure: <a href="https://directframework.com/framework/skills/job-scheduling-and-resource-management/">Job scheduling and resource management</a></li>
+        </ul>
+      </td>
+      <td><em>Check the DIRECT learning resources page for the chosen skill</em></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Completing the pathway
 
