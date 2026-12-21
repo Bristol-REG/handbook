@@ -1,6 +1,6 @@
 ---
 title: Solution design
-order: 20
+order: 10
 ---
 
 Solution design covers how you plan and structure your approach to a problem, from understanding what is needed through to choosing tools and organising the code, data and analysis.

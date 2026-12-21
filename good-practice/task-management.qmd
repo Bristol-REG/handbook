@@ -1,6 +1,6 @@
 ---
 title: Task management
-order: 10
+order: 20
 ---
 
 [Task management](https://en.wikipedia.org/wiki/Task_management) is the process of identifying, organising, prioritising and tracking the work needed to reach a goal.
