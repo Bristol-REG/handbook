@@ -9,10 +9,10 @@ The essential pathway aims to collect together a set of skills which are relevan
 
 For this, we have made use of a [skills framework](skills-framework.qmd) and some linked resources, considering a minimal set of skills needed for someone working on an RTP project. We have highlighted the following areas:
 
- - Communication
- - Task and time management
- - Solution design
- - Role-specific technical skill
+1. Communication
+2. Task and time management
+3. Solution design
+4. Role-specific technical skill
 
 ## Skills
 
@@ -20,14 +20,16 @@ Based on these broad areas, we have selected the following [skills and competenc
 
 <table class="table">
   <colgroup>
-    <col style="width: 5%">
+    <col style="width: 3%">
+    <col style="width: 13%">
     <col style="width: 20%">
-    <col style="width: 55%">
+    <col style="width: 44%">
     <col style="width: 20%">
   </colgroup>
   <thead>
     <tr>
       <th></th>
+      <th>Area</th>
       <th>Skill</th>
       <th>Description</th>
       <th>Resources</th>
@@ -36,35 +38,39 @@ Based on these broad areas, we have selected the following [skills and competenc
   <tbody>
     <tr>
       <td>1</td>
+      <td>Communication</td>
       <td><a href="https://directframework.com/framework/skills/software-requirements/">Software requirements</a></td>
       <td>Ability to effectively elicit, analyse and document the needs and requirements of stakeholders, translating them into a clear and actionable set of software specifications.</td>
       <td><a href="https://www.nngroup.com/articles/user-interviews/">User Interviews 101</a></td>
     </tr>
     <tr>
       <td>2</td>
+      <td>Task and time management</td>
       <td><a href="https://directframework.com/framework/skills/task-management/">Task management</a></td>
       <td>Ability to effectively identify, break down, organise, assign, prioritise and track tasks and the use of resources (time, money and human resources) to ensure goals are achieved efficiently, within scope, and on schedule.</td>
       <td><a href="../good-practice/task-management.qmd">Good practices: Task management</a></td>
     </tr>
     <tr>
       <td>3</td>
+      <td>Solution design</td>
       <td><a href="https://directframework.com/framework/skills/good-software-practices/">Good software practices</a></td>
       <td>Understanding of and expertise in developing and maintaining software that adheres to the "good" software practices and knowledge of tools that test for them.</td>
       <td><a href="../good-practice/solution-design.qmd">Good practices: Solution Design</a></td>
     </tr>
     <tr>
       <td>4</td>
-      <td>Your choice of technical skill</td>
+      <td colspan="2">Role-specific technical skill</td>
       <td>
         <p>
             Choose one skill relevant to your role you'd like to learn more about from <a href="https://directframework.com/framework/skills_and_competencies/#information-and-data-technologies">Information and data technologies</a>,
             <a href="https://directframework.com/framework/skills_and_competencies/#software-design-and-development">Software design and development</a>
             or <a href="https://directframework.com/framework/skills_and_competencies/#digital-research-infrastructures">Digital research infrastructures</a>.
         </p>
+        <p>For example:</p>
         <ul>
-          <li>e.g. For Data science and analytics: <a href="https://directframework.com/framework/skills/data-and-statistical-analysis/">Data and statistical analysis</a></li>
-          <li>e.g. For Cloud infrastructure: <a href="https://directframework.com/framework/skills/virtualisation-and-container-infrastructure/">Virtualisation and container infrastructure</a></li>
-          <li>e.g. For HPC infrastructure: <a href="https://directframework.com/framework/skills/job-scheduling-and-resource-management/">Job scheduling and resource management</a></li>
+          <li>for data science and analytics:<br><a href="https://directframework.com/framework/skills/data-and-statistical-analysis/">Data and statistical analysis</a></li>
+          <li>for cloud infrastructure:<br><a href="https://directframework.com/framework/skills/virtualisation-and-container-infrastructure/">Virtualisation and container infrastructure</a></li>
+          <li>for HPC infrastructure:<br><a href="https://directframework.com/framework/skills/job-scheduling-and-resource-management/">Job scheduling and resource management</a></li>
         </ul>
       </td>
       <td><em>Check the DIRECT learning resources page for the chosen skill</em></td>
